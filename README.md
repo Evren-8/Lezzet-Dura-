@@ -18,9 +18,6 @@ HTML5 (semantik etiketler), CSS3 (Flexbox, Grid, media query), JavaScript (fonks
 ## Canlı Site
 (https://evren-8.github.io/Lezzet-Dura-/)
 
-## Ekran Görüntüleri
-(Buraya masaüstü ve mobil ekran görüntülerini ekle)
-
 ## Kaynaklar
 - Yemek fotoğrafları: internetten alınmıştır (Google Görseller; ezogelin çorbası görseli Nefis Yemek Tarifleri, irmik helvası görseli Keverin Mutfağı sitelerinden). Eğitim amaçlı kullanılmıştır.
 - Kodlama sürecinde yapay zekâ desteği alınmıştır; kodlar incelenip öğrenilmiştir.
