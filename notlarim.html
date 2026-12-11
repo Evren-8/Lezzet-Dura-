@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Durağı - Not Defterim</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/notlar.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 Lezzet Durağı</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarifler.html">Tarifler</a>
+      <a href="notlarim.html" class="aktif">Not Defterim</a>
+      <a href="yorumlar.html">Yorumlar</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-alani">
+      <h2>📓 Not Defterim</h2>
+      <p>Kendi tariflerini, alışveriş listeni ya da denemek istediklerini buraya yaz.</p>
+
+      <form id="notFormu">
+        <label for="notBaslik">Başlık</label>
+        <input type="text" id="notBaslik" placeholder="Örn: Anneannemin kurabiyesi">
+        <p class="hata" id="notBaslikHata"></p>
+
+        <label for="notIcerik">Notun</label>
+        <textarea id="notIcerik" rows="5" placeholder="En az 5 karakter"></textarea>
+        <p class="hata" id="notIcerikHata"></p>
+
+        <button type="submit" class="buton">Notu Kaydet</button>
+        <p id="notBasari"></p>
+      </form>
+    </section>
+
+    <section class="notlar-alani">
+      <h2>Kayıtlı Notlarım</h2>
+      <input type="text" id="notAra" class="not-ara" placeholder="Notlarda ara...">
+      <p id="notSayisi"></p>
+      <div id="notListesi" class="not-listesi"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lezzet Durağı - Web Programlama Dönem Projesi</p>
+  </footer>
+</body>
+</html>

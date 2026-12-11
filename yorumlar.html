@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Durağı - Yorumlar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/veri.js" defer></script>
+  <script src="js/yorumlar.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 Lezzet Durağı</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarifler.html">Tarifler</a>
+      <a href="notlarim.html">Not Defterim</a>
+      <a href="yorumlar.html" class="aktif">Yorumlar</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-alani">
+      <h2>💬 Yorum Yap</h2>
+      <p>Denediğin bir tarif hakkında puanını ve yorumunu paylaş.</p>
+
+      <form id="yorumFormu">
+        <label for="yorumTarif">Tarif</label>
+        <select id="yorumTarif"></select>
+        <p class="hata" id="tarifHata"></p>
+
+        <label>Puanın</label>
+        <div id="yildizlar" class="yildizlar"></div>
+        <p class="hata" id="puanHata"></p>
+
+        <label for="yorumAd">Adın</label>
+        <input type="text" id="yorumAd" placeholder="Adınız">
+        <p class="hata" id="yorumAdHata"></p>
+
+        <label for="yorumMetin">Yorumun</label>
+        <textarea id="yorumMetin" rows="4" placeholder="En az 10 karakter"></textarea>
+        <p class="hata" id="yorumMetinHata"></p>
+
+        <button type="submit" class="buton">Yorumu Gönder</button>
+        <p id="yorumBasari"></p>
+      </form>
+    </section>
+
+    <section class="yorum-alani">
+      <h2>Tüm Yorumlar</h2>
+      <select id="filtreTarif"></select>
+      <p id="yorumOzeti"></p>
+      <div id="yorumListesi"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lezzet Durağı - Web Programlama Dönem Projesi</p>
+  </footer>
+</body>
+</html>

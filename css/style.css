@@ -1,0 +1,527 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdf6ec;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Üst kısım ve menü */
+header {
+  background-color: #c0392b;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+nav a:hover,
+nav a.aktif {
+  background-color: #922b21;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Ana sayfa */
+.hero {
+  background-color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.buton {
+  display: inline-block;
+  background-color: #c0392b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.buton:hover {
+  background-color: #922b21;
+}
+
+.kutular {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.kutu {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Günün tarifi */
+.gunun-tarifi {
+  background-color: white;
+  text-align: center;
+  padding: 25px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.gunun-tarifi img {
+  width: 100%;
+  max-width: 350px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.gunun-tarifi .emoji {
+  font-size: 70px;
+}
+
+.gunun-tarifi h3 {
+  margin: 8px 0;
+}
+
+.gunun-tarifi .buton {
+  margin-top: 15px;
+}
+
+.gunun-tarifi a {
+  color: #c0392b;
+}
+
+#favSayisi {
+  margin-top: 12px;
+  color: #777;
+}
+
+/* Tarifler sayfası */
+.arac-cubugu {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.arac-cubugu input,
+.arac-cubugu select,
+.arac-cubugu button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.arac-cubugu input {
+  flex: 1;
+  min-width: 150px;
+}
+
+.arac-cubugu button {
+  background-color: white;
+  cursor: pointer;
+}
+
+.arac-cubugu button.acik {
+  background-color: #f1c40f;
+}
+
+.tarif-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+  align-items: start; /* bir kart açılınca yanındakiler uzamasın */
+}
+
+.kart {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.kart img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.kart .emoji {
+  font-size: 60px;
+  text-align: center;
+}
+
+.kart h3 {
+  margin: 8px 0;
+}
+
+.kart .bilgi {
+  color: #777;
+  font-size: 14px;
+}
+
+.kart button {
+  margin-top: 10px;
+  margin-right: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.kart button:hover {
+  background-color: #ddd;
+}
+
+.detay h4 {
+  margin-top: 12px;
+  color: #c0392b;
+}
+
+.malzemeler,
+.yapilis {
+  margin-top: 5px;
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.yapilis li {
+  margin-bottom: 4px;
+}
+
+/* Form */
+.form-alani {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+form .buton {
+  margin-top: 20px;
+}
+
+.hata {
+  color: #c0392b;
+  font-size: 14px;
+}
+
+#basariMesaji {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ---- Yeni bölümler ---- */
+
+/* Ana sayfadaki "tüm tarifleri gör" bağlantısı */
+.link-buton {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 18px;
+  border: 2px solid #c0392b;
+  border-radius: 20px;
+  color: #c0392b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-buton:hover {
+  background-color: #c0392b;
+  color: white;
+}
+
+/* Kartlardaki puan ve yorum bağlantısı */
+.kart .puan {
+  color: #d68910;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.yorum-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+/* Yıldız puanlama */
+.yildizlar {
+  margin-top: 5px;
+}
+
+.yildiz {
+  background: none;
+  border: none;
+  font-size: 34px;
+  color: #f1c40f;
+  cursor: pointer;
+  padding: 0 3px;
+}
+
+.yildiz:hover {
+  transform: scale(1.15);
+}
+
+/* Yorumlar ve notlar */
+.son-yorumlar,
+.yorum-alani,
+.notlar-alani {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.yorum-alani {
+  max-width: 600px;
+  margin: 20px auto 0;
+}
+
+.notlar-alani {
+  max-width: 600px;
+  margin: 20px auto 0;
+}
+
+.yorum-alani select,
+.not-ara {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.yorum-kutusu,
+.not-kutusu {
+  border: 1px solid #eee;
+  border-left: 4px solid #c0392b;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.yorum-kutusu strong {
+  color: #c0392b;
+}
+
+.yorum-kutusu p,
+.not-kutusu p {
+  margin: 6px 0;
+  white-space: pre-wrap;
+}
+
+.yorum-kutusu small,
+.not-kutusu small {
+  color: #777;
+  display: block;
+}
+
+.sil-btn {
+  margin-top: 8px;
+  padding: 4px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.sil-btn:hover {
+  background-color: #e6b0aa;
+}
+
+#yorumBasari,
+#notBasari {
+  color: green;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#yorumOzeti,
+#notSayisi {
+  color: #555;
+  font-weight: bold;
+}
+
+/* ---- Yıldız gösterimi ve kart içi yorumlar ---- */
+.yildiz-goster {
+  letter-spacing: 2px;
+  font-size: 20px;
+}
+
+.yildiz-goster .dolu {
+  color: #f1c40f;
+}
+
+.yildiz-goster .bos {
+  color: #ccc;
+}
+
+.kart .puan,
+.gunun-tarifi .puan {
+  color: #555;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+/* Açılan kart tüm satırı kaplasın, yorum formu rahat sığsın */
+.kart.acik {
+  order: -1; /* açılan tarif en üste çıkar, diğerleri altına iner */
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.kart.acik .detay h4:first-child {
+  margin-top: 0;
+}
+
+.kart-yorumlar {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.kart .yildiz {
+  background: none;
+  margin: 0;
+  padding: 0 3px;
+  font-size: 30px;
+}
+
+.kart .yildiz:hover {
+  background: none;
+  transform: scale(1.15);
+}
+
+.kart-yorumlar h4 {
+  color: #c0392b;
+}
+
+.kart-yorumlar form {
+  margin-top: 15px;
+  background-color: #fdf6ec;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.kart-yorumlar input,
+.kart-yorumlar textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.kart-yorumlar .yorum-gonder {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #c0392b;
+  color: white;
+}
+
+.kart-yorumlar .yorum-gonder:hover {
+  background-color: #922b21;
+}
+
+.kart-yorumlar .basari {
+  color: green;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.kart-yorumlar .bos-yorum {
+  color: #777;
+  font-size: 14px;
+}
+
+.kart-yorumlar .yorum-kutusu {
+  font-size: 14px;
+}
+
+/* Mobil görünüm */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 3px;
+  }
+
+  .kutular {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dar ekranlarda açık kart tek sütun olsun */
+@media (max-width: 700px) {
+  .kart.acik {
+    grid-template-columns: 1fr;
+  }
+}

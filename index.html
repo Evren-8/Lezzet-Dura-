@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Durağı - Ana Sayfa</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/veri.js" defer></script>
+  <script src="js/index.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 Lezzet Durağı</h1>
+    <nav>
+      <a href="index.html" class="aktif">Ana Sayfa</a>
+      <a href="tarifler.html">Tarifler</a>
+      <a href="notlarim.html">Not Defterim</a>
+      <a href="yorumlar.html">Yorumlar</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Evde kolayca yapabileceğin tarifler</h2>
+      <p>Pratik ve denenmiş tarifleri bul. Ara, kategoriye göre filtrele, favorile, puanla ve kendi not defterine yaz.</p>
+      <a href="tarifler.html" class="buton">Tariflere Git</a>
+    </section>
+
+    <section class="gunun-tarifi">
+      <h2>Günün Tarifi</h2>
+      <div id="gununTarifi"></div>
+      <button id="yeniTarif" class="buton">🎲 Başka Tarif Öner</button>
+      <p id="favSayisi"></p>
+    </section>
+
+    <section class="kutular">
+      <div class="kutu">
+        <h3>🔍 Ara ve Filtrele</h3>
+        <p>Tarif adına göre ara, çorba, ana yemek, tatlı gibi kategorilere göre listele.</p>
+      </div>
+      <div class="kutu">
+        <h3>⭐ Puanla ve Yorumla</h3>
+        <p>Denediğin tarife 5 üzerinden puan ver, yorumunu yaz.</p>
+      </div>
+      <div class="kutu">
+        <h3>📓 Not Defterim</h3>
+        <p>Kendi notlarını ve aile tariflerini kaydet, sayfa yenilense de kaybolmaz.</p>
+      </div>
+    </section>
+
+    <section class="son-yorumlar">
+      <h2>Son Yorumlar</h2>
+      <div id="sonYorumlar"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lezzet Durağı - Web Programlama Dönem Projesi</p>
+  </footer>
+</body>
+</html>

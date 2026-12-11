@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Durağı - Tarifler</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/veri.js" defer></script>
+  <script src="js/tarifler.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 Lezzet Durağı</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarifler.html" class="aktif">Tarifler</a>
+      <a href="notlarim.html">Not Defterim</a>
+      <a href="yorumlar.html">Yorumlar</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tarifler</h2>
+      <div class="arac-cubugu">
+        <input type="text" id="arama" placeholder="Tarif ara...">
+        <select id="kategori">
+          <option value="hepsi">Tüm Kategoriler</option>
+          <option value="Çorba">Çorba</option>
+          <option value="Ana Yemek">Ana Yemek</option>
+          <option value="Tatlı">Tatlı</option>
+          <option value="Kahvaltı">Kahvaltı</option>
+        </select>
+        <button id="favButonu">⭐ Sadece Favoriler</button>
+      </div>
+      <p id="sonucSayisi"></p>
+      <div id="tarifListesi" class="tarif-listesi"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lezzet Durağı - Web Programlama Dönem Projesi</p>
+  </footer>
+</body>
+</html>

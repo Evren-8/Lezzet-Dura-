@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lezzet Durağı - İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 Lezzet Durağı</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarifler.html">Tarifler</a>
+      <a href="notlarim.html">Not Defterim</a>
+      <a href="yorumlar.html">Yorumlar</a>
+      <a href="iletisim.html" class="aktif">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-alani">
+      <h2>Tarif Öner / İletişim</h2>
+      <p>Bir tarifin mi var? Ya da sorun mu var? Bize yaz.</p>
+
+      <form id="iletisimFormu">
+        <label for="ad">Ad Soyad</label>
+        <input type="text" id="ad" placeholder="Adınız">
+        <p class="hata" id="adHata"></p>
+
+        <label for="eposta">E-posta</label>
+        <input type="text" id="eposta" placeholder="ornek@mail.com">
+        <p class="hata" id="epostaHata"></p>
+
+        <label for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" rows="5" placeholder="En az 10 karakter"></textarea>
+        <p class="hata" id="mesajHata"></p>
+
+        <button type="submit" class="buton">Gönder</button>
+        <p id="basariMesaji"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Lezzet Durağı - Web Programlama Dönem Projesi</p>
+  </footer>
+</body>
+</html>
