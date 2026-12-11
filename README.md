@@ -16,7 +16,8 @@ Evde kolay yapılabilen tarifleri bir arada sunan, arama, kategori filtresi ve f
 HTML5 (semantik etiketler), CSS3 (Flexbox, Grid, media query), JavaScript (fonksiyon, dizi, nesne, DOM, olaylar, localStorage)
 
 ## Canlı Site
-https://KULLANICIADI.github.io/lezzet-duragi/
+[https://KULLANICIADI.github.io/lezzet-duragi/]
+(https://evren-8.github.io/Lezzet-Dura-/)
 
 ## Ekran Görüntüleri
 (Buraya masaüstü ve mobil ekran görüntülerini ekle)
